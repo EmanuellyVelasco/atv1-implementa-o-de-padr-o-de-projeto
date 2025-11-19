@@ -1,4 +1,4 @@
-# Meu Projeto
+# Atividade 1 - Padrão de Projeto - Abstract Factory
 Engenharia de Software - UFR
 Arquitetura de Software - Professor Maikon
 
